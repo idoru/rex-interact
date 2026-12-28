@@ -2,6 +2,19 @@
 
 Collect structured answers in terminal forms and deliver them to local agents. One CLI registers forms, renders them and manages a durable SQLite queue. It runs in any terminal with no Rex or calendar dependency.
 
+![Draft review form with Revise selected, feedback entered and the review checkbox checked](docs/media/review.png)
+
+[Queued response](docs/media/inbox.png) · [Worker claim](docs/media/claim.png) · [Download the demo (MP4, 23s)](https://raw.githubusercontent.com/idoru/rex-interact/main/docs/media/demo.mp4)
+
+<details>
+<summary>Watch a draft review reach the publishing agent</summary>
+
+Select **Revise**, enter feedback and submit the form. The publisher can read the response from its inbox and claim the request when it is ready to work.
+
+![Terminal demo submitting a revision request and inspecting the queued and running states with the CLI](docs/media/demo.gif)
+
+</details>
+
 ## Install
 
 Download the macOS or Linux archive for your architecture from [Releases](https://github.com/idoru/rex-interact/releases). Verify it as described below, extract it and put `rex-interact` on your `PATH`. Or use Go 1.27.5 or later.
