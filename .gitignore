@@ -1,0 +1,4 @@
+/rex-interact
+/dist/
+*.db*
+.DS_Store
